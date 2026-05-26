@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "539366221403",
+    "project_id": "petgo-2e222",
+    "storage_bucket": "petgo-2e222.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:539366221403:android:276f1383fb5c601460817e",
+        "android_client_info": {
+          "package_name": "com.example.petgo_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXekc41FyCZQx_a6YO_nlgsvmxSdypg1U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
